@@ -14,6 +14,7 @@ def create_note(note: StudentNote):
     result = students_records.insert_one(data)
     new = students_records.find_one({"_id": result.inserted_id})
     return student_helper(new)
+#pushing code
 
 
 # GET ALL
